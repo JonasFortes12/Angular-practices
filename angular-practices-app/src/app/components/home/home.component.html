@@ -1,0 +1,17 @@
+
+<h1>Olá. Este é meu primeiro componente Angular! Veja!</h1>
+<h2>Seja bem Vindo à página Home !</h2>
+
+<!-- usando o valor dinâmico diretamente dentro da tag -->
+<button>{{textBtn}}</button>
+
+<!-- Usando o valor dinâmico para propriedades dinâmicas da tag -->
+<label [className]="textBtn"></label>
+
+
+<div style="background-color: blanchedalmond; color: black;">
+    <p>{{count}}</p>
+</div>
+
+<!-- Botão com evento -->
+<button (click)="setCount(1)">Incrementar</button>
